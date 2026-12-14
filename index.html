@@ -62,6 +62,17 @@ section{padding:72px 0;border-top:1px solid var(--line)}
 .person{display:flex;gap:14px;align-items:center}
 .av{width:56px;height:56px;border-radius:50%;background:var(--ink);color:var(--white);display:grid;place-items:center;font:700 1.1rem var(--head)}
 .person small{color:var(--muted);display:block}
+.courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:28px}
+.course{display:flex;flex-direction:column;padding:22px;background:var(--paper);border-radius:10px;border-top:4px solid var(--a)}
+.course:nth-child(3n+2){border-color:var(--c)} .course:nth-child(3n){border-color:var(--g)}
+.course h3{font-size:1.2rem;margin-bottom:8px}
+.course p{color:var(--muted);font-size:.97rem;margin-bottom:14px}
+.tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.tags li{font-size:.8rem;line-height:1.5;padding:3px 10px;border:1px solid var(--line);border-radius:99px;background:var(--white)}
+.meta{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.join{margin-top:32px;font-weight:500}
+.join a{white-space:nowrap}
+.more{display:inline-block;margin-top:10px;font-weight:500;color:var(--g)}
 .contact p{margin-bottom:14px}
 footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
 
@@ -74,7 +85,7 @@ footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-s
   <div class="wrap">
     <a class="logo" href="#home"><img src="logo.png" alt="NexaGen"></a>
     <nav aria-label="Main">
-      <a href="#about">About</a><a href="#services">What we do</a><a href="#projects">Projects</a><a href="#team">Team</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#services">What we do</a><a href="#trainings">Trainings</a><a href="#projects">Projects</a><a href="#team">Team</a><a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -118,19 +129,65 @@ footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-s
   </div>
 </section>
 
-<section class="alt" id="projects">
+<section class="alt" id="trainings">
+  <div class="wrap">
+    <h2>Trainings</h2>
+    <p>Programs we have run for students and researchers.</p>
+    <div class="courses">
+      <article class="course">
+        <h3>Introduction to Biological Data Analytics</h3>
+        <p>Foundations of genetic data analysis and bioinformatics, with hands-on work on real data.</p>
+        <ul class="tags"><li>Genomic data</li><li>Python &amp; core libraries</li><li>Real data analysis</li><li>Bioinformatics in research</li></ul>
+        <div class="meta">Online · Beginner → Intermediate · Hands&#8209;on</div>
+      </article>
+      <article class="course">
+        <h3>Bioinformatics in Human Genomics</h3>
+        <p>Exploring the human genome through genomic databases, variant analysis and a practical project.</p>
+        <ul class="tags"><li>NCBI</li><li>Ensembl</li><li>ClinVar</li><li>SNP analysis</li><li>Genome browsers</li><li>Python</li></ul>
+        <div class="meta">Beginner · 5 lessons · Hands&#8209;on</div>
+      </article>
+      <article class="course">
+        <h3>Beyond the Sequence: Biological Databases &amp; Bioinformatics Resources</h3>
+        <p>How core biological and bioinformatics resources are used in scientific research, with practical tasks.</p>
+        <ul class="tags"><li>NCBI</li><li>UniProt</li><li>PDB</li><li>AlphaFold</li></ul>
+        <div class="meta">Beginner · 2 weeks, 4 lessons · Hands&#8209;on</div>
+      </article>
+      <article class="course">
+        <h3>Bioinformatics Fundamentals: BioPython</h3>
+        <p>Analysing biological data with Python, from sequence handling to simple analysis pipelines. No prior programming needed.</p>
+        <ul class="tags"><li>Seq objects</li><li>FASTA / GenBank</li><li>Bio.Entrez</li><li>Alignment</li><li>BLAST</li><li>Bio.motifs</li></ul>
+        <div class="meta">Online · Beginner</div>
+      </article>
+      <article class="course">
+        <h3>Cancer Bioinformatics</h3>
+        <p>Cancer genomics through hands-on analysis of real NGS data, ending with simulated tumor board cases.</p>
+        <ul class="tags"><li>NGS data</li><li>VCF annotation</li><li>ClinVar</li><li>OncoKB</li><li>Targeted therapy</li><li>Molecular Tumor Board</li></ul>
+        <div class="meta">Online · Certificate · GitHub project</div>
+      </article>
+      <article class="course">
+        <h3>Decoding Medicine: Genomics, Diseases &amp; Bioinformatics</h3>
+        <p>Using real biological data to find disease-linked genes, mutations and potential biomarkers, and interpreting the results.</p>
+        <ul class="tags"><li>Genomics</li><li>Disease analysis</li><li>Biomarkers</li><li>Precision medicine</li></ul>
+        <div class="meta">Hands&#8209;on · Real bioinformatics workflow</div>
+      </article>
+    </div>
+    <p class="join">Want to join an upcoming training? Call us at <a href="tel:+994507614064">+994 50 761 40 64</a>.</p>
+  </div>
+</section>
+
+<section id="projects">
   <div class="wrap">
     <h2>Projects</h2>
     <p>Our current work.</p>
     <div class="grid">
-      <div class="item"><h3>Phycorestore</h3><p>Restoring aquatic ecosystems and building ecosystems that stay resilient in harsh conditions.</p></div>
+      <div class="item"><h3>Phycorestore</h3><p>Restoring aquatic ecosystems and building ecosystems that stay resilient in harsh conditions.</p><a class="more" href="https://salima-m.github.io/phycorestore2/" target="_blank" rel="noopener">Visit the project →</a></div>
       <div class="item"><h3>Protein Environment</h3><p>Investigation of mutation sites and their local structural context.</p></div>
-      <div class="item"><h3>ATP Evolution</h3><p>Evolutionary map of ATP synthesis structures.</p></div>
+      <div class="item"><h3>ATP Evolution</h3><p>Evolutionary map of ATP synthesis structures.</p><a class="more" href="https://docs.google.com/document/d/1TRugucUGNCQjQq6O3PBWq2t3Ew5W8vxU/edit?usp=drivesdk&amp;ouid=114198335925746261749&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">Read the project →</a></div>
     </div>
   </div>
 </section>
 
-<section id="team">
+<section class="alt" id="team">
   <div class="wrap">
     <h2>Team</h2>
     <p>The people behind NexaGen.</p>
@@ -142,7 +199,7 @@ footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-s
   </div>
 </section>
 
-<section class="contact alt" id="contact">
+<section class="contact" id="contact">
   <div class="wrap">
     <h2>Contact</h2>
     <p>Want to join, collaborate, or ask a question? Send an email to <a href="mailto:nexagen.bioinfo@gmail.com">nexagen.bioinfo@gmail.com</a>.</p>
@@ -172,4 +229,3 @@ footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 </script>
 </body>
 </html>
-n
